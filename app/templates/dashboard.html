@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETL Data Processing and Visualization System</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="topbar">
+        <div>
+            <h1>ETL Data Processing and Visualization System</h1>
+            <p>Local diploma prototype for extraction, transformation, loading, analytics, and visualization.</p>
+        </div>
+    </header>
+
+    <main class="layout">
+        <section class="toolbar" aria-label="Dashboard actions">
+            <button id="runCsvBtn">Run CSV ETL</button>
+            <button id="runJsonBtn">Run JSON ETL</button>
+            <button id="refreshBtn">Refresh Dashboard</button>
+            <button id="clearBtn" class="danger">Clear Data</button>
+        </section>
+
+        <div id="message" class="message" role="status"></div>
+
+        <section class="kpi-grid">
+            <article class="kpi-card">
+                <span>Total processed records</span>
+                <strong id="kpiRecords">0</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Total value</span>
+                <strong id="kpiTotal">0.00</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Average value</span>
+                <strong id="kpiAverage">0.00</strong>
+            </article>
+            <article class="kpi-card">
+                <span>Last ETL status</span>
+                <strong id="kpiStatus">-</strong>
+            </article>
+        </section>
+
+        <section class="charts-grid">
+            <div class="chart-panel">
+                <h2>Total value by category</h2>
+                <canvas id="categoryBarChart"></canvas>
+            </div>
+            <div class="chart-panel">
+                <h2>Total value by date</h2>
+                <canvas id="dateLineChart"></canvas>
+            </div>
+            <div class="chart-panel">
+                <h2>Records count by category</h2>
+                <canvas id="categoryPieChart"></canvas>
+            </div>
+        </section>
+
+        <section class="tables-grid">
+            <div class="table-panel">
+                <h2>Recent processed records</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Category</th>
+                                <th>Value</th>
+                                <th>Description</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recordsTable"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="table-panel">
+                <h2>Recent ETL logs</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Started</th>
+                                <th>Status</th>
+                                <th>Extracted</th>
+                                <th>Processed</th>
+                                <th>Failed</th>
+                            </tr>
+                        </thead>
+                        <tbody id="logsTable"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>

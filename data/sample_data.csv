@@ -1,0 +1,12 @@
+event_date,category,value,description
+2026-05-01,Sales,1250.50,Online order
+2026-05-02,Logistics,300.00,Delivery cost
+2026-05-03,Marketing,800.00,Advertisement campaign
+2026-05-04,Sales,1450.75,Retail order
+2026-05-05,Support,120.00,Customer service cost
+2026-05-05,Support,120.00,Customer service cost
+2026-05-06,Sales,,Empty value
+2026-05-07,Marketing,-50.00,Negative value
+invalid-date,Sales,100.00,Invalid date
+2026-05-08,,250.25,Missing category should become Unknown
+2026-05-09, logistics ,450.00, Warehouse handling 

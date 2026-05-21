@@ -1,0 +1,83 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+venv.bak/
+
+# dotenv files (secrets)
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Pytest
+.pytest_cache/
+
+# Mypy / type checkers
+.mypy_cache/
+.pytype/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# SQLite and other local DB files
+*.sqlite3
+*.db
+*.db-journal
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.idea/
+
+# Node
+node_modules/
+
+# Docker
+docker-compose.override.yml
+
+# Secrets and keys
+*.pem
+*.key
+
+# Terraform (if any)
+.terraform/
+
+# Ignore compiled frontend assets if generated
+app/static/*.map
+app/static/*.min.js
+
+# Keep sample data tracked; ignore large exports or local data dumps
+data/*.sqlite
+data/*.db
+
+# If .env is already committed, remove it from git history or untrack it:
+# git rm --cached .env ; git commit -m "Remove .env from repo" ;

@@ -1,0 +1,56 @@
+[
+  {
+    "event_date": "2026-05-10",
+    "category": "Sales",
+    "value": 980.75,
+    "description": "Marketplace order"
+  },
+  {
+    "event_date": "2026-05-11",
+    "category": "Logistics",
+    "value": 210.0,
+    "description": "Packaging and delivery"
+  },
+  {
+    "event_date": "2026-05-12",
+    "category": "Marketing",
+    "value": 560.4,
+    "description": "Social media campaign"
+  },
+  {
+    "event_date": "2026-05-13",
+    "category": "Support",
+    "value": 135.0,
+    "description": "Client support operations"
+  },
+  {
+    "event_date": "2026-05-13",
+    "category": "Support",
+    "value": 135.0,
+    "description": "Client support operations"
+  },
+  {
+    "event_date": "2026-05-14",
+    "category": "Sales",
+    "value": "",
+    "description": "Empty value"
+  },
+  {
+    "event_date": "2026-05-15",
+    "category": "Marketing",
+    "value": -15,
+    "description": "Negative value"
+  },
+  {
+    "event_date": "not-a-date",
+    "category": "Logistics",
+    "value": 330,
+    "description": "Invalid date"
+  },
+  {
+    "event_date": "2026-05-16",
+    "category": "",
+    "value": 410.25,
+    "description": "Missing category should become Unknown"
+  }
+]
